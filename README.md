@@ -1,16 +1,16 @@
-# Privacy Policy for Expense Tracker
+# Privacy Policy for Qoobo
 
 **Last Updated:** February 7, 2026
 
 ## Introduction
 
-Expense Tracker ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our expense tracking application.
+Qoobo ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we handle your information when you use our expense tracking application.
 
 ## Data Collection
 
 **We do not collect, store, or process any of your personal data on our servers.**
 
-All data you enter into Expense Tracker, including:
+All data you enter into Qoobo, including:
 - Expense and earning records
 - Transaction amounts and descriptions
 - Categories and tags
@@ -20,7 +20,7 @@ All data you enter into Expense Tracker, including:
 
 ## iCloud Sync
 
-Expense Tracker uses Apple's CloudKit service to sync your data across your Apple devices (iPhone, iPad, Mac) that are signed in to the same iCloud account.
+Qoobo uses Apple's CloudKit service to sync your data across your Apple devices (iPhone, iPad, Mac) that are signed in to the same iCloud account.
 
 - Your data is transmitted directly between your devices and Apple's iCloud servers
 - We do not have access to, cannot view, and do not store your iCloud data
@@ -36,7 +36,7 @@ The app includes currency conversion features that use exchange rates:
 
 ## Third-Party Services
 
-Expense Tracker does not use any third-party analytics, advertising, or tracking services. We do not share your information with any third parties because we never have access to it in the first place.
+Qoobo does not use any third-party analytics, advertising, or tracking services. We do not share your information with any third parties because we never have access to it in the first place.
 
 ## Data Security
 
@@ -54,7 +54,7 @@ You have complete control over your data:
 
 ## Children's Privacy
 
-Expense Tracker does not knowingly collect any information from anyone, including children under the age of 13. The app is designed to work entirely on-device.
+Qoobo does not knowingly collect any information from anyone, including children under the age of 13. The app is designed to work entirely on-device.
 
 ## Changes to This Policy
 
@@ -64,7 +64,7 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 ## Contact Us
 
-If you have any questions about this Privacy Policy or Expense Tracker's privacy practices, please contact us at:
+If you have any questions about this Privacy Policy or Qoobo's privacy practices, please contact us at:
 
 **Email:** [hey@vlado.me]  
 **Website:** [https://vlado.me](https://vlado.me)
